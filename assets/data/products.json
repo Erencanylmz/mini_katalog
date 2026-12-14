@@ -1,0 +1,196 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "AirPods Pro (2. Nesil)",
+      "tagline": "Aktif gürültü engelleme",
+      "description": "Kulak içi tasarımı ve aktif gürültü engelleme özelliğiyle çevredeki sesi azaltır. Şeffaf mod sayesinde gerektiğinde dış sesleri de duyabilirsin. Şarj kutusuyla birlikte uzun süre dinleme imkânı sunar.",
+      "price": 249,
+      "category": "Kulaklık",
+      "image": "assets/images/airpods_pro.png",
+      "specs": [
+        {
+          "label": "Pil",
+          "value": "6 saat"
+        },
+        {
+          "label": "Kutu ile",
+          "value": "30 saat"
+        },
+        {
+          "label": "Suya dayanım",
+          "value": "IP54"
+        }
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": 2,
+      "name": "AirPods Max",
+      "tagline": "Kulak üstü yüksek ses kalitesi",
+      "description": "Kulak üstü tasarımı, yumuşak kulak yastıkları ve güçlü sürücüleriyle detaylı bir ses sunar. Gürültü engelleme ve uzamsal ses desteğiyle uzun dinleme seanslarında konforludur.",
+      "price": 549,
+      "category": "Kulaklık",
+      "image": "assets/images/airpods_max.png",
+      "specs": [
+        {
+          "label": "Pil",
+          "value": "20 saat"
+        },
+        {
+          "label": "Ağırlık",
+          "value": "385 g"
+        },
+        {
+          "label": "Bağlantı",
+          "value": "Bluetooth 5.0"
+        }
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": 3,
+      "name": "HomePod",
+      "tagline": "Oda dolduran ses",
+      "description": "Odanın akustiğini algılayarak sesi otomatik ayarlayan akıllı hoparlör. Derin baslar ve net tizler sunar; sesli komutlarla ev cihazlarını da kontrol edebilir.",
+      "price": 299,
+      "category": "Hoparlör",
+      "image": "assets/images/homepod.png",
+      "specs": [
+        {
+          "label": "Yükseklik",
+          "value": "16.8 cm"
+        },
+        {
+          "label": "Ses",
+          "value": "360°"
+        },
+        {
+          "label": "Renk",
+          "value": "2 renk"
+        }
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": 4,
+      "name": "HomePod mini",
+      "tagline": "Küçük boyut, güçlü ses",
+      "description": "Avuç içine sığan küre tasarımlı akıllı hoparlör. Boyutuna göre güçlü ve dengeli ses verir. Birden fazla hoparlörü farklı odalara yerleştirerek evin her yerinde müzik dinleyebilirsin.",
+      "price": 99,
+      "category": "Hoparlör",
+      "image": "assets/images/homepod_mini.png",
+      "specs": [
+        {
+          "label": "Yükseklik",
+          "value": "8.4 cm"
+        },
+        {
+          "label": "Ses",
+          "value": "360°"
+        },
+        {
+          "label": "Renk",
+          "value": "5 renk"
+        }
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": 5,
+      "name": "iPhone 15 Pro",
+      "tagline": "Titanyum tasarım",
+      "description": "Hafif titanyum gövde, güçlü işlemci ve gelişmiş kamera sistemiyle profesyonel bir akıllı telefon. Yüksek yenileme hızlı ekranı akıcı bir kullanım sunar.",
+      "price": 999,
+      "category": "Telefon",
+      "image": "assets/images/iphone_15_pro.png",
+      "specs": [
+        {
+          "label": "Ekran",
+          "value": "6.1 inç"
+        },
+        {
+          "label": "Depolama",
+          "value": "128 GB"
+        },
+        {
+          "label": "Kamera",
+          "value": "48 MP"
+        }
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": 6,
+      "name": "MacBook Pro 14\"",
+      "tagline": "Profesyoneller için güç",
+      "description": "Yüksek performanslı işlemcisi ve parlak ekranıyla yazılım, tasarım ve video işleri için uygun dizüstü bilgisayar. Uzun pil ömrü sayesinde gün boyu çalışabilirsin.",
+      "price": 1599,
+      "category": "Bilgisayar",
+      "image": "assets/images/macbook_pro.png",
+      "specs": [
+        {
+          "label": "Ekran",
+          "value": "14.2 inç"
+        },
+        {
+          "label": "Bellek",
+          "value": "8 GB"
+        },
+        {
+          "label": "Pil",
+          "value": "22 saat"
+        }
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": 7,
+      "name": "iPad Air",
+      "tagline": "Hafif, hızlı, renkli",
+      "description": "İnce ve hafif tasarımıyla ders notu almak, çizim yapmak ve film izlemek için ideal tablet. Kalem ve klavye aksesuarlarıyla uyumludur.",
+      "price": 599,
+      "category": "Tablet",
+      "image": "assets/images/ipad_air.png",
+      "specs": [
+        {
+          "label": "Ekran",
+          "value": "10.9 inç"
+        },
+        {
+          "label": "Depolama",
+          "value": "64 GB"
+        },
+        {
+          "label": "Ağırlık",
+          "value": "461 g"
+        }
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "name": "Apple Watch Series 9",
+      "tagline": "Sağlığın bileğinde",
+      "description": "Aktivite takibi, bildirimler ve antrenman modlarıyla gün boyu yanında olan akıllı saat. Parlak ekranı güneş altında da rahatça okunur.",
+      "price": 399,
+      "category": "Saat",
+      "image": "assets/images/apple_watch.png",
+      "specs": [
+        {
+          "label": "Kasa",
+          "value": "45 mm"
+        },
+        {
+          "label": "Pil",
+          "value": "18 saat"
+        },
+        {
+          "label": "Suya dayanım",
+          "value": "50 m"
+        }
+      ],
+      "rating": 4.3
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+name: mini_katalog
+description: "Flutter eğitimi kapsamında geliştirilen Mini Katalog Uygulaması."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Yönerge gereği ekstra paket kullanılmamıştır (yalnızca Flutter SDK).
+dependencies:
+  cupertino_ui: ^1.1.8
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/
